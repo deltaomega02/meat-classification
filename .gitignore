@@ -1,0 +1,9 @@
+MeatData/
+processed_224/
+processed_299/
+dataset/
+models/
+__pycache__/
+*.keras
+*.pkl
+.DS_Store
